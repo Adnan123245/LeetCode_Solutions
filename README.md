@@ -26,6 +26,7 @@ The solutions of LeetCode 75 all at one place
 | [0283-move-zeroes](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
+| [1004-max-consecutive-ones-iii](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -41,11 +42,13 @@ The solutions of LeetCode 75 all at one place
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
+| [1004-max-consecutive-ones-iii](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1732-find-the-highest-altitude](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
@@ -82,4 +85,8 @@ The solutions of LeetCode 75 all at one place
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0933-number-of-recent-calls) |
+## Binary Search
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
