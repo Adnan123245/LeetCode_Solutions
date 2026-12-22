@@ -1,23 +1,28 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-    int l=std::size(height);
-    int i=0,j=l-1;
-    int max_water=0;
-    while(i<j)
-    {
-        int current_height=std::min(height[i],height[j]);
-        int width=j-i;
-        max_water=std::max(max_water,current_height*width);
-        if(height[i]>height[j])
+        int left=0;
+        int l=height.size();
+        int right=l-1;
+        int result=0;
+        int area=0;
+        while(left<right)
         {
-            j--;
+            area=(right-left)*min(height[left],height[right]);
+            result=max(area,result);
+            if(min(height[left],height[right])==height[left])
+            {
+                left++;
+            }
+            else if(min(height[left],height[right])==height[right])
+            {
+                right--;
+            }
+            else if(min(height[left],height[right])==height[left] && min(height[left],height[right])==height[right])
+            {
+                right--;
+            }
         }
-        else
-        {
-            i++;
-        }
-    }
-    return max_water;
+        return result;
     }
 };
