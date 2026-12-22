@@ -8,12 +8,14 @@ The solutions of LeetCode 75 all at one place
 | ------- |
 | [0011-container-with-most-water](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0011-container-with-most-water) |
 | [0283-move-zeroes](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0283-move-zeroes) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
 | ------- |
+| [0345-reverse-vowels-of-a-string](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
