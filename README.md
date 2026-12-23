@@ -29,6 +29,7 @@ The solutions of LeetCode 75 all at one place
 | [0643-maximum-average-subarray-i](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1207-unique-number-of-occurrences](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1732-find-the-highest-altitude) |
@@ -58,6 +59,7 @@ The solutions of LeetCode 75 all at one place
 ## Hash Table
 |  |
 | ------- |
+| [1207-unique-number-of-occurrences](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
