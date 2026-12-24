@@ -103,4 +103,12 @@ The solutions of LeetCode 75 all at one place
 |  |
 | ------- |
 | [2352-equal-row-and-column-pairs](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/2352-equal-row-and-column-pairs) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Adnan123245/LeetCode_Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
